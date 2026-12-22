@@ -1,0 +1,33 @@
+:root {
+  --ink: #2b2420;
+  --muted: #6f655e;
+  --accent: #b8432f;
+  --paper: #fbf7f2;
+  --line: #e8ded3;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 17px/1.65 Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+header { padding-top: 48px; display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+.brand { font-size: 22px; font-weight: bold; color: var(--ink); text-decoration: none; }
+nav a { font: 600 14px/1 system-ui, sans-serif; color: var(--muted); text-decoration: none; margin-left: 18px; }
+nav a:hover, nav a[aria-current] { color: var(--accent); }
+h1 { font-size: 40px; line-height: 1.15; margin: 56px 0 16px; }
+h2 { font-size: 22px; margin: 40px 0 8px; }
+p, li { color: var(--ink); }
+.lede { font-size: 20px; color: var(--muted); }
+.note {
+  border-left: 4px solid var(--accent); background: #fff; padding: 14px 18px;
+  font: 15px/1.6 system-ui, sans-serif; color: var(--muted);
+}
+a { color: var(--accent); }
+footer {
+  margin-top: 64px; padding-top: 20px; padding-bottom: 48px; border-top: 1px solid var(--line);
+  font: 14px/1.6 system-ui, sans-serif; color: var(--muted);
+}
+.small { font: 14px/1.6 system-ui, sans-serif; color: var(--muted); }
